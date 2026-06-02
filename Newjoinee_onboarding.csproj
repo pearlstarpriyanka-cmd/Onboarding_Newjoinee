@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>5ee7b622-d7c2-4eda-a138-0ee0ee9c958b</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="WelcomeApp\WelcomeApp.csproj" />
+  </ItemGroup>
+
+  <!-- Docker/Container tooling removed to avoid requiring Docker Desktop in the development environment -->
+
+</Project>
